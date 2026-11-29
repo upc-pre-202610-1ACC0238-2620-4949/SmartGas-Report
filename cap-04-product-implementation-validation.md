@@ -533,6 +533,18 @@ Las entrevistas de validación se realizaron en el Sprint 2 (AV2) con el formato
 - **URL:** [entrevista](https://drive.google.com/file/d/1Dpluux3DtNrfDMyzvRR0W2mU27yRkGs0/view?usp=sharing)
 - **Resumen:** Kevin, de 34 años, administra una pollería en Surquillo, donde la cocina y el almacén de balones se revisan solo al abrir y al cerrar. Tras ver la demostración, valoró poder ver todas las zonas en una pantalla e identificar cuál tiene problemas, sobre todo el almacén. Señaló que sabría qué hacer ante la alerta, aunque pidió que llegue a todo el equipo de cocina. Calificó el registro por QR con 4 de 5, consideró útil el historial exportable como respaldo ante inspecciones y eligió el plan Profesional.
 
+#### Entrevista 2:
+
+![Entrevista validación 2](./assets/etrvistaValidacion-segmento2.png)
+
+- **Nombres y apellidos:** Raí Beizaga
+- **Edad:** 21
+- **Distrito:** Jesús María
+- **Inicio:** 0:00
+- **Duración:** 9:58
+- **URL:** [entrevista]([https://drive.google.com/file/d/1Dpluux3DtNrfDMyzvRR0W2mU27yRkGs0/view?usp=sharing](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202310436_upc_edu_pe/IQBc7MPqn7YET7UVZPSD-ppAAR0gf--h6A07P6YLtyJ60Rw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QRtwuI))
+- **Resumen:**Raí, de 21 años, trabaja como ayudante de cocina en el restaurante Terminal Pesquero en Jesús María, donde la cocina y el almacén de balones se revisan de forma manual y fuera de horario dependen de los vecinos o el vigilante ante cualquier fuga. Tras ver la demostración, valoró la claridad de la pantalla principal, las instrucciones ante alertas críticas y poder separar el local entre cocina y almacén. Señaló que sabría qué hacer ante la alerta, aunque pidió agregar una confirmación antes de marcarla como falsa alarma para evitar errores por los nervios, además de mostrar lecturas en tiempo real, estado de batería y respaldo sin internet. Calificó el registro por QR con 5 de 5, consideró útil el historial exportable para inspecciones de Defensa Civil y estimó que el dueño pagaría entre S/ 50 y S/ 80 al mes por un plan intermedio.
+
 ### 4.3.3. Evaluaciones según heurísticas
 
 Como paso previo a las entrevistas con usuarios, el equipo realizó una evaluación heurística interna de los mock-ups y del prototipo de la app, según el formato del Anexo E del enunciado.
