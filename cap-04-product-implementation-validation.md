@@ -475,31 +475,54 @@ Las entrevistas de validación se realizarán con la versión de la app distribu
 
 ### 4.3.1. Diseño de Entrevistas
 
-**Objetivo.** Validar si los usuarios comprenden el estado de su cocina, reaccionan correctamente ante una alerta y registran un sensor sin ayuda, usando el landing page y la app instalada en un dispositivo físico.
+**Objetivo.** Validar si los usuarios comprenden el estado de su cocina, la respuesta guiada ante una alerta y el registro de sensores, a partir de una demostración de la app, y recoger su disposición a usarla y pagar por ella.
 
-**Participantes.** De tres a cinco por segmento, priorizando a quienes participaron en las entrevistas iniciales (Saúl, Sheila y Sonia; Raí, Kevin y Rubén).
+**Participantes.** Dos por segmento: Omar Rivera y Renzo Villafuerte (familias), y Kevin Torres y Raí Beizaga (restaurantes). Raí también participó en las entrevistas iniciales.
 
-**Elementos a evaluar y tareas**
+**Estructura de la sesión**
 
-Todas las tareas se aplican a ambos segmentos (familias y restaurantes).
+Cada entrevista se realizó en tres partes: (1) preguntas de contexto sobre el entrevistado y la seguridad de su cocina, (2) demostración guiada de la app por el entrevistador y (3) preguntas sobre su apreciación. La demostración fue la misma para ambos segmentos.
 
-| Producto | Tarea | User flow asociado |
-|:--|:--|:--|
-| Landing Page | Encontrar el precio del plan Professional y descargar la app. | — |
-| App | Iniciar sesión y decir en voz alta el estado de la cocina. | User Flow 1 |
-| App | Responder a una alerta crítica simulada y llamar al contacto de emergencia. | User Flow 2 |
-| App | Registrar un nuevo sensor escaneando su QR. | User Flow 3 |
-| App | Encontrar los incidentes de la última semana y resolver uno. | User Flow 4 |
-| App | Cambiar el umbral de gas y el idioma a español. | User Flow 5 |
+| Flujo mostrado en la demostración | User flow asociado |
+|:--|:--|
+| Inicio de sesión y estado general de la cocina | User Flow 1 |
+| Alerta crítica simulada: notificación, guía de respuesta y llamada al contacto | User Flow 2 |
+| Registro de un sensor escaneando su QR | User Flow 3 |
+| Historial de incidentes y resolución de un incidente | User Flow 4 |
+| Configuración de umbrales e idioma | User Flow 5 |
 
-**Preguntas después de las tareas**
+**Preguntas de contexto (parte 1)**
 
-1. ¿Qué fue lo primero que entendió al abrir la app?
-2. Cuando recibió la alerta, ¿supo qué hacer? ¿Qué le faltó?
-3. ¿Qué tan fácil le resultó registrar el sensor? (escala del 1 al 5)
-4. ¿Qué información adicional necesitaría para confiar en las alertas?
-5. ¿Cuánto estaría dispuesto a pagar al mes por SmartGas? ¿Qué plan elegiría?
-6. ¿Recomendaría SmartGas a un familiar o a otro negocio? ¿Por qué?
+| Familias | Restaurantes |
+|:--|:--|
+| ¿Me dice su nombre, edad y en qué distrito vive? | ¿Me dice su nombre, edad y en qué distrito trabaja? |
+| ¿A qué se dedica? | ¿A qué se dedica y qué cargo tiene? |
+| ¿Con cuántas personas vive y quién cocina normalmente? | ¿Cuántas personas trabajan en cocina y en qué horario? |
+| ¿Qué gas usa: balón o gas natural? | ¿Qué equipos usan gas y dónde guardan los balones? |
+| ¿Alguna vez tuvo una fuga o un susto con el gas? | ¿Han tenido algún incidente con el gas o con calor excesivo? |
+| ¿Cómo revisa hoy que la cocina esté segura cuando sale de casa? | ¿Cómo controlan hoy la seguridad de la cocina? |
+| — | ¿Qué pasa si ocurre algo cuando usted no está en el local? |
+
+**Preguntas de apreciación (parte 3)**
+
+Para ambos segmentos:
+
+1. ¿Qué fue lo que más le llamó la atención de la app?
+2. Si le llegara esa alerta, ¿sabría qué hacer? ¿Qué le faltaría?
+3. Del 1 al 5, ¿qué tan fácil le parece agregar un sensor con el QR?
+4. ¿Qué necesitaría para confiar en las alertas?
+5. ¿Cuánto pagaría al mes y qué plan elegiría?
+6. ¿Lo recomendaría a un familiar o a otro negocio? ¿Por qué?
+
+Solo familias:
+
+7. ¿Entendió fácilmente si la cocina estaba segura o no?
+8. ¿Hay algo que no usaría o que le parezca complicado?
+
+Solo restaurantes:
+
+7. ¿Le serviría separar el local en zonas como cocina y almacén?
+8. ¿Le sería útil el historial y exportarlo?
 
 ### 4.3.2. Registro de Entrevistas
 
@@ -518,6 +541,18 @@ Las entrevistas de validación se realizaron en el Sprint 2 (AV2) con el formato
 - **Duración:** 8:31
 - **URL:** [entrevista](https://drive.google.com/file/d/1w1PtoD81jJq55DU9XKlIVaMKMc96KQ5p/view?usp=sharing)
 - **Resumen:** Omar, de 26 años, trabaja como cocinero y usa gas a diario. Tras ver la demostración, destacó que la app avise al celular aunque no esté en la cocina y que el estado se entienda por colores. Indicó que, ante la alerta, sabría qué hacer gracias a los pasos que muestra la app, y calificó como fácil el registro de sensores por QR. Para confiar en las alertas pidió saber que el sensor sigue funcionando y tiene batería, y sugirió que la alerta también llegue a otra persona de confianza.
+
+#### Entrevista 2:
+
+![Entrevista validación 3](./assets/validacion-entrevista3.png)
+
+- **Nombres y apellidos:** Renzo Villafuerte
+- **Edad:** 20
+- **Distrito:** Santiago de Surco
+- **Inicio:** 0:00
+- **Duración:** [completar]
+- **URL:** [entrevista](https://drive.google.com/file/d/1ek51LyBYZAocb7uXTT6HPssdgy-LMmBR/view?usp=sharing)
+- **Resumen:** Renzo, de 20 años, es estudiante de Ingeniería de Software en la UPC y vive en Santiago de Surco con su familia, donde cocinan con balón de gas. Recordó un susto por una hornilla mal cerrada y señaló que hoy solo revisan las perillas y la llave del balón antes de salir, sin forma de saber qué pasa después. Tras ver la demostración, destacó que la app avise al celular aunque no esté en casa y que el estado se entienda rápido por los colores. Indicó que sabría qué hacer ante la alerta gracias a los pasos, aunque pidió que también llegue a sus padres. Calificó el registro por QR con 5 de 5, pidió ver la batería y la conexión del sensor para confiar en las alertas, consideró que el historial es poco útil en un hogar y eligió el plan Básico de S/ 30.
 
 ##### Segmento objetivo #2 Administradores y Chefs de Restaurantes
 
