@@ -550,7 +550,7 @@ Las entrevistas de validación se realizaron en el Sprint 2 (AV2) con el formato
 - **Edad:** 20
 - **Distrito:** Santiago de Surco
 - **Inicio:** 0:00
-- **Duración:** [completar]
+- **Duración:** 8:36
 - **URL:** [entrevista](https://drive.google.com/file/d/1ek51LyBYZAocb7uXTT6HPssdgy-LMmBR/view?usp=sharing)
 - **Resumen:** Renzo, de 20 años, es estudiante de Ingeniería de Software en la UPC y vive en Santiago de Surco con su familia, donde cocinan con balón de gas. Recordó un susto por una hornilla mal cerrada y señaló que hoy solo revisan las perillas y la llave del balón antes de salir, sin forma de saber qué pasa después. Tras ver la demostración, destacó que la app avise al celular aunque no esté en casa y que el estado se entienda rápido por los colores. Indicó que sabría qué hacer ante la alerta gracias a los pasos, aunque pidió que también llegue a sus padres. Calificó el registro por QR con 5 de 5, pidió ver la batería y la conexión del sensor para confiar en las alertas, consideró que el historial es poco útil en un hogar y eligió el plan Básico de S/ 30.
 
