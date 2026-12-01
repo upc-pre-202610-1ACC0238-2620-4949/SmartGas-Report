@@ -469,6 +469,344 @@ Durante el Sprint 1 el equipo creó en cada repositorio las ramas `main` y `deve
 
 El gráfico muestra que la participación en el informe está distribuida entre los cinco integrantes, mientras que el código del Sprint 1 se concentró en pocos integrantes: Franco Rioja registró los siete commits de la app Android y Yeira Huaman y Diego Guevara los del landing page. Como acción de mejora para el Sprint 2, cada integrante desarrollará al menos una User Story de la app en su propia rama feature y la integrará mediante pull request, para que la contribución al código quede registrada de forma equilibrada.
 
+### 4.2.2. Sprint 2
+
+#### 4.2.2.1. Sprint Planning 2
+
+El Sprint 2 corresponde a la entrega AV2. Su planificación tomó como insumos el feedback del TB1, la retrospectiva del Sprint 1 y el requisito del AV2: app Android conectada a los web services desplegados, landing page actualizado con el equipo y los videos, y la app en Flutter con un avance del 30 %.
+
+| Sprint # | Sprint 2 |
+|:--|:--|
+| **Sprint Planning Background** | |
+| Date | 2026-10-07 |
+| Time | 08:00 PM |
+| Location | Reunión virtual en Discord |
+| Prepared By | Rioja Nuñez, Franco Diego |
+| Attendees (to planning meeting) | Espinar Martínez, Gabriel Ferran / Guevara Serrano, Diego Ismael / Huaman Olivos, Yeira Shari / Rioja Nuñez, Franco Diego / Vivar Cesar, David Ignacio |
+| Sprint n – 1 Review Summary | En el TB1 se presentaron el landing page desplegado, los web services desplegados y la primera versión de las pantallas core de la app Android. Quedó pendiente conectar todas las pantallas a los web services y distribuir la app. |
+| Sprint n – 1 Retrospective Summary | El código del Sprint 1 se concentró en pocos integrantes. El equipo acordó que cada integrante desarrolle su bounded context en su propia rama, lo suba desde su cuenta y lo integre mediante pull request. |
+| **Sprint Goal & User Stories** | |
+| Sprint 2 Goal | Our focus is on connecting every Android screen to the deployed web services (incidents, notifications, history, reports, settings and plans), allowing users to create, edit and delete zones and sensors, and starting the Flutter app. We believe it delivers a usable monitoring experience backed by real data. This will be confirmed when a user installs the APK, signs in, manages a zone and its sensors and receives an alert generated from a sensor reading. |
+| Sprint 2 Velocity | 55 Story Points |
+| Sum of Story Points | 55 Story Points |
+
+#### 4.2.2.2. Aspect Leaders and Collaborators
+
+A partir de este sprint se agrega la app en Flutter como aspecto del proyecto.
+
+| Team Member (Last Name, First Name) | GitHub Username | Landing Page L/C | Web Services L/C | Android App L/C | Flutter App L/C | UX/UI Design L/C | Project Report L/C |
+|:--|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| Espinar Martínez, Gabriel Ferran | zzZero14 | L | C | C | C | C | C |
+| Guevara Serrano, Diego Ismael | Digetto | C | C | L | C | C | C |
+| Huaman Olivos, Yeira Shari | YeiShari | C | C | C | C | L | C |
+| Rioja Nuñez, Franco Diego | FrancoDiegoR | C | C | C | C | C | L |
+| Vivar Cesar, David Ignacio | DarkBeider20 | C | L | C | L | C | C |
+
+#### 4.2.2.3. Sprint Backlog 2
+
+El objetivo del Sprint 2 es conectar la app Android a los web services desplegados, completar las pantallas de incidentes, notificaciones, historial, reportes, configuración y planes, implementar el CRUD de zonas y sensores, publicar el landing page actualizado e iniciar la app en Flutter.
+
+<div align="center">
+  <img alt="Board de Trello del Sprint 2" src="assets/96-Trello_Sprint2_Board.png" />
+</div>
+
+| User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|:--|:--|:--|:--|:--|:--:|:--|:--|
+| US14 | Generar evento de anomalía | T01 | Incident Detection context | Capas de dominio, datos y presentación del bounded context Incident Detection. | 6 | Gabriel Espinar | Done |
+| US17, US18, US26 | Confirmar y atender alertas | T02 | Incident Prevention & Notification context | Notificaciones del dispositivo, confirmación y atención de alertas. | 6 | Gabriel Espinar | Done |
+| US22, US23, US24 | Configurar límites, contactos y preferencias | T03 | IAM domain and services | Modelos `Account`, `SafetySettings`, `EmergencyContact` y `NotificationPreferences`, `AuthService`, `SettingsService` y `ProfileService`. | 8 | Yeira Huaman | Done |
+| US05, US06 | Registrar sensor y asociarlo a una zona | T04 | Kitchen Monitoring data | Repositorios y conexión de las pantallas de Kitchen Monitoring con los web services. | 6 | Diego Guevara | Done |
+| US19, US20 | Consultar y filtrar el historial | T05 | Navigation and history | Conexión de las pantallas de autenticación, inicio, alertas, historial, ajustes, planes y reportes. | 5 | David Vivar | Done |
+| US21 | Generar reporte de seguridad | T06 | Security reports screen | Pantalla de reportes del bounded context Post-Incident Procedures. | 4 | David Vivar | Done |
+| US25 | Guardar datos locales | T07 | Home dashboard and session | Dashboard de inicio y sesión conectada al modelo de cuenta de IAM. | 4 | David Vivar | Done |
+| — | Gestión de suscripción | T08 | Plans screen | Pantalla de planes, `SubscriptionRepository` y módulo de dependencias. | 4 | David Vivar | Done |
+| US05, US06 | CRUD de zonas y sensores | T09 | Zone and sensor editing | Editar y eliminar zonas y eliminar sensores desde la app. | 5 | David Vivar | Done |
+| TS04, TS05 | API de alertas e integración externa | T10 | Web services update | Detalle de ubicación del sensor, endpoints `GET`, `PUT` y `DELETE` de zonas y sensores, y conexión mediante `DATABASE_URL`. | 6 | David Vivar | Done |
+| — | Distribución de la app | T11 | Android APK pipeline | Workflow de GitHub Actions que compila el APK de depuración. | 3 | David Vivar | Done |
+| — | App Flutter (30 %) | T12 | Flutter app base | Inicio de sesión, inicio, zonas y alertas consumiendo los web services. | 8 | David Vivar | Done |
+| US01 | Conocer la propuesta de valor | T13 | Landing base and language | Estructura, estilos y cambio de idioma del landing page. | 4 | Franco Rioja | Done |
+| US01 | Conocer la propuesta de valor | T14 | Hero and about us | Hero y sección Nosotros. | 3 | Yeira Huaman | Done |
+| US01 | Conocer la propuesta de valor | T15 | About and benefits | Secciones Nosotros y Beneficios. | 3 | Diego Guevara | Done |
+| US02 | Conocer los planes | T16 | Features and plans | Secciones de características y planes. | 3 | Gabriel Espinar | Done |
+| US01 | Conocer al equipo | T17 | Videos, team and contact | Videos, equipo actual y formulario de contacto. | 3 | David Vivar | Done |
+
+#### 4.2.2.4. Development Evidence for Sprint Review
+
+En el Sprint 2 cada integrante subió su bounded context de la app Android desde su propia cuenta, y cada uno desarrolló una sección del landing page.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:--|:--|:--|:--|:--|:--|
+| Frontend | main | 9d6f84d | feat(iam): Add IamDataModule for dependency injection of services and repositories | Inyección de dependencias de IAM. | 13/11/2026 |
+| Frontend | main | 0eb9ac0 | feat(iam): Add domain model classes for Account, AccountSettings, EmergencyContact, NotificationPreferences, Profile, SafetySettings, and AccountActivity | Modelo de dominio de IAM. | 13/11/2026 |
+| Frontend | main | 28b510d | feat(iam): Implement presentation layer for authentication with Login and Register ViewModels | ViewModels de autenticación. | 13/11/2026 |
+| Frontend | main | d76c30c | feat(iam): Add AccountRepository and ProfileService for authentication and profile management | Repositorio de cuentas y perfil. | 13/11/2026 |
+| Frontend | main | db864e3 | feat(iam): Add AuthService and SettingsService for authentication and settings management | Servicios de autenticación y ajustes. | 13/11/2026 |
+| Frontend | main | 05087e9 | Integrar datos de Kitchen Monitoring | Capa de datos de Kitchen Monitoring. | 13/11/2026 |
+| Frontend | main | 6d33918 | Conectar pantallas de Kitchen Monitoring | Pantallas de zonas y sensores conectadas. | 13/11/2026 |
+| Frontend | main | 2c625e4 | feat(incident-detection): Add Incident Detection bounded context | Bounded context Incident Detection. | 13/11/2026 |
+| Frontend | main | 425478e | feat(incident-prevention-notification): Add Incident Prevention Notification bounded context | Bounded context de notificaciones. | 13/11/2026 |
+| Frontend | main | eae0db7 | feat(subscriptions): add plans screen, subscription repository and DI module | Planes y suscripción. | 13/11/2026 |
+| Frontend | main | 3742a53 | feat(post-incident): add security reports screen | Reportes de seguridad. | 13/11/2026 |
+| Frontend | main | f44b555 | feat(shared): add home dashboard and connect session to the IAM account model | Dashboard de inicio y sesión. | 13/11/2026 |
+| Frontend | main | 5b07507 | feat(navigation): connect auth, home, alerts, history, settings, plans and reports screens | Navegación entre pantallas. | 13/11/2026 |
+| Frontend | main | 7c3cb4c | chore(config): point the API base URL to the Render deployment | URL de los web services desplegados. | 13/11/2026 |
+| Frontend | main | 315b7ed | feat(kitchen-monitoring): edit and delete zones and delete sensors | CRUD de zonas y sensores. | 13/11/2026 |
+| Frontend | main | fc16419 | ci: build the debug APK with GitHub Actions | Compilación automática del APK. | 13/11/2026 |
+| Backend | main | c2bce74 | feat(mobile): add sensor location detail and align responses with the Android app | Respuestas alineadas con la app. | 13/11/2026 |
+| Backend | main | 41ff6a7 | feat(config): read the database connection from DATABASE_URL | Conexión a PostgreSQL en Render. | 13/11/2026 |
+| Backend | main | 103007c | feat(monitoring): add get by id, update and delete endpoints for zones and sensors | Endpoints del CRUD. | 13/11/2026 |
+| Frontend-Flutter | main | b49b60f | feat: add SmartGas Flutter app base (login, home, zones and alerts) | Base de la app Flutter. | 13/11/2026 |
+| Landing-Page | main | 4bd5b42 | Change language to Spanish and update metadata | Idioma y metadatos. | 13/11/2026 |
+| Landing-Page | main | 75ab5e1 | feat(about-us): add changes | Sección Nosotros. | 13/11/2026 |
+| Landing-Page | main | 3469bde | feat(landing): add about and benefits sections | Nosotros y Beneficios. | 13/11/2026 |
+| Landing-Page | main | 0c7e778 | feat(landing): add features and pricing plans sections | Características y planes. | 13/11/2026 |
+| Landing-Page | main | 6dc8e89 | feat(landing): add videos, team and contact sections | Videos, equipo y contacto. | 13/11/2026 |
+| Landing-Page | main | cf5f9b2 | Landing: ajusta grafica a 24 h, beneficio de historial y enlaces de secciones | Ajustes finales. | 13/11/2026 |
+
+#### 4.2.2.5. Testing Suite Evidence for Sprint Review
+
+```gherkin
+# US17-confirm-alert.feature
+Feature: US17 Confirm a received alert
+  As a user
+  I want to confirm that I received an alert
+  So that my emergency contact knows I am aware of the incident
+
+  Scenario: The user confirms an active alert
+    Given the user has an active notification for a gas incident
+    When the user taps "Confirm"
+    Then the app sends PATCH /notifications/{id}/confirm
+    And the alert is shown as confirmed
+```
+
+```gherkin
+# US05-delete-zone.feature
+Feature: Delete a zone
+  Scenario: The zone has no sensors
+    Given the user owns a zone without sensors
+    When the user deletes the zone
+    Then the API responds 204 No Content
+    And the zone disappears from the list
+
+  Scenario: The zone still has sensors
+    Given the user owns a zone with at least one sensor
+    When the user deletes the zone
+    Then the API responds 409 Conflict
+    And the app shows "The zone still has sensors."
+```
+
+#### 4.2.2.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 2 la app Android funciona en un dispositivo físico conectada a los web services de Render: inicio de sesión y registro, inicio con el estado general, zonas y sensores con su CRUD, incidentes, alertas, historial, reportes, ajustes y planes. El landing page actualizado muestra el equipo actual, los videos y las secciones desarrolladas por cada integrante, y la app Flutter permite iniciar sesión y consultar el inicio, las zonas y las alertas.
+
+<div align="center">
+  <img alt="Landing page desplegada" src="assets/87-Landing_Desplegada.png" />
+</div>
+
+#### 4.2.2.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 2 se agregaron los endpoints que completan el CRUD de zonas y sensores. Se documentan con OpenAPI en https://backend-rxmh.onrender.com/swagger/index.html.
+
+| Endpoint | Verbo | Parámetros | Acción implementada | Respuesta |
+|:--|:--|:--|:--|:--|
+| `/api/v1/zones/{id}` | GET | Path: id | Consulta una zona con sus sensores. | 200 ZoneResponse · 404 |
+| `/api/v1/zones/{id}` | PUT | Path: id; body: name, description, sensitivity | Actualiza una zona. | 200 · 400 nombre vacío · 404 |
+| `/api/v1/zones/{id}` | DELETE | Path: id | Elimina una zona sin sensores. | 204 · 404 · 409 zona con sensores |
+| `/api/v1/sensors/{id}` | GET | Path: id | Consulta un sensor. | 200 SensorResponse · 404 |
+| `/api/v1/sensors/{id}` | DELETE | Path: id | Elimina un sensor. | 204 · 404 |
+
+#### 4.2.2.8. Software Deployment Evidence for Sprint Review
+
+| Producto | Plataforma | URL | Estado |
+|:--|:--|:--|:--|
+| Landing Page | Netlify | https://smartgas-landingpage.netlify.app/ | Actualizado |
+| Web Services | Render (Docker) + PostgreSQL | https://backend-rxmh.onrender.com/swagger/index.html | Desplegado desde el repositorio Backend |
+| App Android | GitHub Actions (APK de depuración) | Artifact `SmartGas-debug-apk` | Compilación automática |
+
+1. **Web services.** Se creó el servicio Docker de Render a partir del repositorio Backend de la organización y una base de datos PostgreSQL. La conexión se configura con la variable `DATABASE_URL`, que el backend convierte en cadena de conexión de Npgsql.
+2. **App Android.** `Constants.BASE_URL` apunta a `https://backend-rxmh.onrender.com/api/v1/`. El workflow `android-apk.yml` compila el APK en cada push y lo publica como artifact.
+
+#### 4.2.2.9. Team Collaboration Insights during Sprint
+
+Siguiendo el acuerdo de la retrospectiva, en el Sprint 2 cada integrante subió su bounded context de la app Android desde su propia cuenta: Yeira Huaman IAM, Diego Guevara Kitchen Monitoring, Gabriel Espinar Incident Detection e Incident Prevention & Notification, y David Vivar la integración con los web services, Subscriptions y Post-Incident Procedures. En el landing page los cinco integrantes subieron una sección cada uno.
+
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint 3 corresponde al Trabajo Final. Sus insumos fueron el feedback del AV2 y el requisito del TF: flujo completo con registro por segmento y términos y condiciones, CRUD completo en Android y en Flutter, al menos 20 datos reales en la base de datos, los cuatro requisitos del Project Statement y la distribución con Firebase App Distribution.
+
+| Sprint # | Sprint 3 |
+|:--|:--|
+| **Sprint Planning Background** | |
+| Date | 2026-11-14 |
+| Time | 08:00 PM |
+| Location | Reunión virtual en Discord |
+| Prepared By | Rioja Nuñez, Franco Diego |
+| Attendees (to planning meeting) | Espinar Martínez, Gabriel Ferran / Guevara Serrano, Diego Ismael / Huaman Olivos, Yeira Shari / Rioja Nuñez, Franco Diego / Vivar Cesar, David Ignacio |
+| Sprint n – 1 Review Summary | En el AV2 se presentó la app Android conectada a los web services, el landing page actualizado y la app Flutter al 30 %. El docente pidió mostrar en el TF los dos cambios principales respecto al AV2, el sprint con sus engineering tasks en el documento y en la herramienta, el avance de cada integrante en las dos apps, el landing anterior frente al actual y un CRUD completo; además, usar Android para el segmento hogar y Flutter para el segmento restaurante. |
+| Sprint n – 1 Retrospective Summary | La app Flutter avanzó menos que la nativa. El equipo acordó repartir la app Flutter en cuatro partes sin archivos compartidos, una por integrante, para que cada una se integre por pull request en cualquier orden. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | Our focus is on completing the Flutter app for restaurant administrators (sign-up with terms and conditions, persistent session, offline zones, full zone and sensor CRUD and QR registration with the camera), adding the terms and conditions to the Android app, loading real demo data and distributing both apps with Firebase App Distribution. We believe it delivers a complete product for both customer segments. This will be confirmed when the instructor installs both apps from Firebase App Distribution, signs up accepting the terms and creates, edits and deletes a zone and a sensor. |
+| Sprint 3 Velocity | 27 Story Points |
+| Sum of Story Points | 27 Story Points |
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+| Team Member (Last Name, First Name) | GitHub Username | Landing Page L/C | Web Services L/C | Android App L/C | Flutter App L/C | UX/UI Design L/C | Project Report L/C |
+|:--|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| Espinar Martínez, Gabriel Ferran | zzZero14 | L | C | C | C | C | C |
+| Guevara Serrano, Diego Ismael | Digetto | C | C | L | C | C | C |
+| Huaman Olivos, Yeira Shari | YeiShari | C | C | C | C | L | C |
+| Rioja Nuñez, Franco Diego | FrancoDiegoR | C | C | C | C | C | L |
+| Vivar Cesar, David Ignacio | DarkBeider20 | C | L | C | L | C | C |
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El objetivo del Sprint 3 es completar la app Flutter para el segmento restaurante, agregar los términos y condiciones en Android, cargar datos reales y distribuir ambas apps con Firebase App Distribution.
+
+Board del Sprint 3: [SmartGas · Sprint 3](https://trello.com/b/qzRuywEt/smartgas-sprint-3)
+
+| User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|:--|:--|:--|:--|:--|:--:|:--|:--|
+| US01 | Registrarse en la app | T01 | Sign-up page by segment (Flutter) | Registro con selección de hogar o restaurante y campos opcionales por rol. | 5 | Yeira Huaman | Done |
+| US01 | Registrarse en la app | T02 | Terms acceptance in sign-up (Flutter) | Casilla obligatoria de términos con enlace a la página de términos. | 3 | Yeira Huaman | Done |
+| US01 | Registrarse en la app | T03 | Terms and conditions screen (Android) | Pantalla de términos en español e inglés, abierta desde el registro y desde Ajustes. | 4 | David Vivar | Done |
+| US02 | Iniciar sesión | T04 | Persistent session (Flutter) | Guardar la cuenta con `shared_preferences` y restaurar la sesión al abrir la app. | 4 | Franco Rioja | Done |
+| US03 | Gestionar perfil | T05 | Account tab (Flutter) | Pestaña Cuenta con los datos del usuario, su segmento y acceso a los términos. | 3 | Franco Rioja | Done |
+| US04 | Cerrar sesión | T06 | Sign out (Flutter) | Cerrar sesión y borrar los datos guardados en el teléfono. | 2 | Franco Rioja | Done |
+| US08 | Ver sensores registrados | T07 | Offline zones (Flutter) | Guardar las zonas en el teléfono y mostrarlas sin conexión. | 3 | Franco Rioja | Done |
+| US08 | Ver sensores registrados | T08 | Zones CRUD (Flutter) | Crear, editar y eliminar zonas, con el manejo de la zona que aún tiene sensores. | 6 | Diego Guevara | Done |
+| US07 | Configurar sensor | T09 | Edit and delete sensors (Flutter) | Editar o eliminar un sensor desde el detalle de la zona. | 4 | Gabriel Espinar | Done |
+| US27 | Usar cámara para registrar sensor | T10 | QR sensor registration (Flutter) | Escaneo del QR con `mobile_scanner` y formulario del sensor prellenado. | 6 | Gabriel Espinar | Done |
+| — | Distribución de las apps | T11 | Flutter APK pipeline | Workflow que analiza el código y compila el APK en cada push. | 4 | David Vivar | Done |
+| — | Distribución de las apps | T12 | Firebase App Distribution | Proyecto `smartgas-fire`, las dos apps y el grupo de verificadores `docentes`. | 4 | David Vivar | Done |
+| — | Datos reales | T13 | Demo data for both segments | Script que carga 2 cuentas, 6 zonas, 9 sensores y 12 lecturas. | 3 | David Vivar | Done |
+| — | Validación | T14 | Validation interviews | Entrevistas de validación con usuarios de ambos segmentos. | 6 | Gabriel Espinar, Franco Rioja | Done |
+| — | Informe | T15 | Report for the TF | Sprints 2 y 3, insights y conclusiones. | 6 | Franco Rioja, David Vivar | Done |
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:--|:--|:--|:--|:--|:--|
+| Frontend | feature/terms-and-conditions | 67b3aee | feat(iam): add terms and conditions screen, open it from sign-up and settings | Términos y condiciones en Android (US01). | 24/11/2026 |
+| Frontend | feature/terms-and-conditions | 812c755 | ci: distribute the APK with Firebase App Distribution from main | Distribución desde main. | 24/11/2026 |
+| Frontend-Flutter | develop | a43c7a7 | ci: build the Flutter debug APK with GitHub Actions | Compilación automática del APK. | 24/11/2026 |
+| Frontend-Flutter | develop | 4abb333 | build: update the Android Gradle Plugin to 9.1.1 and Gradle to 9.5.0 | Versiones exigidas por Flutter 3.50. | 24/11/2026 |
+| Frontend-Flutter | develop | cde0b42 | ci: distribute the APK with Firebase App Distribution from main | Distribución desde main. | 24/11/2026 |
+| Frontend-Flutter | develop | a705bcd | feat: sesión persistente, zonas sin conexión, cuenta, términos y lectura de QR | Almacenamiento local, cuenta y términos (US02, US03, US04, US08). | 01/12/2026 |
+| Frontend-Flutter | feature/iam | 2a4b33a | feat(iam): add registration page and integrate terms acceptance in login | Registro con términos (US01). | 01/12/2026 |
+| Frontend-Flutter | feature/iam | 5d44daa | feat(auth): implement sign-up functionality with role and optional fields | Registro por segmento (US01). | 01/12/2026 |
+| Frontend-Flutter | feature/iam | e261deb | feat(account): add JSON serialization and role-based segment labeling | Modelo de cuenta. | 01/12/2026 |
+| Frontend-Flutter | feature/zones-crud | e00a222 | feat(kitchen-monitoring): create, edit and delete zones | CRUD de zonas (US08). | 01/12/2026 |
+| Frontend-Flutter | feature/sensors-crud-qr | 8a86b14 | feat(kitchen-monitoring): register sensors by scanning their QR with the camera, edit and delete them | Sensores y QR (US07, US27). | 01/12/2026 |
+| Backend | main | 7ae96c1 | chore(scripts): add demo data seed for both customer segments | Datos reales para ambos segmentos. | 24/11/2026 |
+
+Pull requests del sprint: Frontend #3 y #4; Frontend-Flutter #1 (feature/iam), #2 (feature/zones-crud), #3 (feature/sensors-crud-qr) y #4 (develop → main).
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+```gherkin
+# US01-sign-up-terms.feature
+Feature: US01 Sign up in the app
+  As a user
+  I want to create an account choosing my segment
+  So that I can monitor my home or restaurant
+
+  Scenario: The user accepts the terms
+    Given the user fills in valid data and chooses "Restaurant administrator"
+    And the user checks "I accept the terms and conditions"
+    When the user taps "Create account"
+    Then the API responds 201 Created
+    And the app opens the home screen
+
+  Scenario: The user does not accept the terms
+    Given the user fills in valid data
+    And the terms checkbox is not checked
+    Then the "Create account" button is disabled
+```
+
+```gherkin
+# US27-register-sensor-qr.feature
+Feature: US27 Use the camera to register a sensor
+  Scenario: The QR code is valid
+    Given the user opens a zone and taps "Add sensor"
+    And the user grants camera permission
+    When the user scans a SmartGas QR code
+    Then the sensor form is filled with its code and type
+    And saving it sends POST /sensors and shows the sensor in the zone
+```
+
+```gherkin
+# US08-offline-zones.feature
+Feature: US08 View registered zones without connection
+  Scenario: There is no connection
+    Given the user opened the zones list at least once
+    And the phone has no connection
+    When the user opens the zones list
+    Then the app shows the saved zones
+    And the app shows a banner saying the data may be outdated
+```
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+Al cierre del Sprint 3 SmartGas cuenta con dos apps que comparten los web services: la app Android para el segmento hogar y la app Flutter para el segmento restaurante. En ambas el usuario se registra eligiendo su segmento y aceptando los términos, que puede volver a consultar desde Ajustes (Android) o Cuenta (Flutter), y gestiona zonas y sensores con el CRUD completo. En Flutter puede además registrar sensores escaneando su QR y consultar sus zonas sin conexión.
+
+**Cumplimiento de los requisitos del Project Statement**
+
+| Requisito | App Android | App Flutter |
+|:--|:--|:--|
+| Almacenamiento local | Sesión, preferencias y último estado del inicio. | Sesión, último correo y zonas guardadas con `shared_preferences`. |
+| Recurso del dispositivo | Cámara para el QR, vibración, notificaciones y marcador telefónico. | Cámara para escanear el QR del sensor (`mobile_scanner`). |
+| Backend | API REST en ASP.NET Core con PostgreSQL, desplegada en Render. | La misma API. |
+| Servicio externo | Clima exterior de Open-Meteo, consultado por el backend. | Firebase App Distribution para la entrega de ambas apps. |
+
+**Datos reales cargados.** La base de datos contiene dos cuentas de demostración, una por segmento, sin textos repetidos:
+
+| Segmento | Cuenta | Zonas | Sensores |
+|:--|:--|:--|:--|
+| Hogar | Lucía Paredes Rojas (Surco) | Cocina familiar, Lavandería con terma | HOG-CK-01, HOG-CK-02, HOG-LV-03 |
+| Restaurante | Carlos Quispe Mendoza, Cevichería El Muelle (Chorrillos) | Cocina caliente, Zona de freidoras, Almacén de balones, Parrilla de mariscos | MUE-CC-01, MUE-CC-02, MUE-FR-03, MUE-AL-04, MUE-AL-05, MUE-PA-06 |
+
+En total se cargaron 31 registros: 2 cuentas, 2 contactos de emergencia, 6 zonas, 9 sensores y 12 lecturas con sus incidentes.
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+En el Sprint 3 no se agregaron endpoints: la app Flutter consume los mismos que la app Android. Para el flujo completo usa `POST /auth/sign-up` y `POST /auth/sign-in` (registro e inicio de sesión), `GET`, `POST`, `PUT` y `DELETE` de `/zones` (CRUD de zonas) y `GET`, `POST`, `PATCH` y `DELETE` de `/sensors` (CRUD de sensores). Los datos reales se cargaron con el script `scripts/seed_demo_data.py` del repositorio Backend, que usa estos mismos endpoints y no duplica registros si se ejecuta más de una vez.
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+| Producto | Plataforma | URL | Estado |
+|:--|:--|:--|:--|
+| Landing Page | Netlify | https://smartgas-landingpage.netlify.app/ | Desplegado |
+| Web Services | Render (Docker) + PostgreSQL | https://backend-rxmh.onrender.com/swagger/index.html | Desplegado |
+| App Android | Firebase App Distribution | Proyecto `smartgas-fire`, app `com.smartgas_frontend` | Distribuida al grupo `docentes` |
+| App Flutter | Firebase App Distribution | Proyecto `smartgas-fire`, app `com.smartgas.smartgas_flutter` | Distribuida al grupo `docentes` |
+
+1. **Firebase App Distribution.** Se creó el proyecto `smartgas-fire` en Firebase, se registraron las dos apps Android y se creó el grupo de verificadores `docentes`, que incluye al docente del curso.
+2. **Compilación.** Los workflows `android-apk.yml` y `flutter-apk.yml` compilan el APK en cada push. Al integrar en `main` incluyen un paso que publica la versión en Firebase App Distribution cuando el repositorio tiene configurados los secrets `FIREBASE_APP_ID` y `FIREBASE_SERVICE_ACCOUNT`; mientras tanto, el APK del artifact se sube desde la consola de Firebase.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Para el TF la app Flutter se repartió en cuatro partes sin archivos compartidos: Franco Rioja almacenamiento local, cuenta y términos; Yeira Huaman registro por segmento; Diego Guevara CRUD de zonas; y Gabriel Espinar CRUD de sensores con lectura de QR. David Vivar preparó la base del proyecto, la compilación automática y la distribución, y agregó los términos en la app Android. Cada parte se subió desde la cuenta de su responsable y se integró en `develop` mediante pull request.
+
+<div align="center">
+  <img alt="Commits por integrante en los cinco repositorios" src="assets/98-Insights_TF.png" />
+</div>
+
+| Integrante | GitHub | Frontend | Frontend-Flutter | Backend | Landing-Page | SmartGas-Report | Total |
+|:--|:--|:--:|:--:|:--:|:--:|:--:|:--:|
+| Espinar Martínez, Gabriel Ferran | zzZero14 | 2 | 1 | 0 | 1 | 20 | 24 |
+| Guevara Serrano, Diego Ismael | Digetto | 2 | 1 | 0 | 2 | 8 | 13 |
+| Huaman Olivos, Yeira Shari | YeiShari | 5 | 3 | 0 | 3 | 6 | 17 |
+| Rioja Nuñez, Franco Diego | FrancoDiegoR | 1 | 1 | 0 | 4 | 12 | 18 |
+| Vivar Cesar, David Ignacio | DarkBeider20 | 13 | 5 | 4 | 2 | 5 | 29 |
+| **Total** | | **23** | **11** | **4** | **12** | **51** | **101** |
+
+*Fuente: commits sin merges de la rama `main` de cada repositorio, al 1 de diciembre de 2026. En Backend solo se cuentan los commits desde el 7 de octubre, porque el historial anterior corresponde a Aplicaciones Web.*
+
+Los cinco integrantes tienen commits en las dos apps móviles, en el landing page y en el informe. El trabajo de backend y de despliegue se concentró en David Vivar, líder de Web Services, y el del informe en Gabriel Espinar y Franco Rioja.
+
 ## 4.3. Validation Interviews
 
 Las entrevistas de validación se realizarán con la versión de la app distribuida en el Sprint 2, con usuarios de ambos segmentos, y combinarán la observación de tareas con la evaluación según heurísticas. En el TB1 se presenta su diseño y una evaluación heurística interna del prototipo realizada por el equipo.
@@ -683,10 +1021,14 @@ Los cinco problemas se registraron como tareas en el Sprint Backlog 2.
 4. **Sobre el diseño de la solución.** El enfoque Domain-Driven Design permitió reutilizar los web services de Aplicaciones Web, cuyos bounded contexts se ajustaron tras contrastarlos con el código: se incorporó Payment Management y las integraciones externas se modelaron como Anti-Corruption Layers. El C4 Model documenta ahora los cinco productos de la solución, incluidas las dos aplicaciones móviles.
 5. **Sobre la experiencia móvil.** Los wireflows, user flows y mock-ups muestran que los flujos críticos se completan en pocos pasos: la respuesta a una alerta requiere dos interacciones desde la notificación. La evaluación heurística interna identificó cinco problemas, el más grave relacionado con la prevención de errores al marcar una falsa alarma, que se corregirán en el Sprint 2.
 
+6. **Sobre la implementación.** SmartGas pasó de pantallas sobre datos simulados a un producto conectado de punta a punta: landing page, web services con PostgreSQL, una app Android para el segmento hogar y una app Flutter para el segmento restaurante, ambas sobre la misma API y distribuidas con Firebase App Distribution. Organizar el código por bounded contexts permitió construir la segunda app reutilizando el mismo modelo del dominio.
+7. **Sobre el trabajo en equipo.** Repartir el trabajo por bounded context en el Sprint 2, y la app Flutter en partes sin archivos compartidos en el Sprint 3, permitió que los cinco integrantes contribuyeran a las dos apps desde sus propias cuentas e integraran su trabajo mediante pull requests revisados.
+
 ### Recomendaciones y próximos pasos (roadmap)
 
-- **Sprint 2 (AV2):** completar los web services (FCM, registro de dispositivos y planes), implementar las alertas push, el historial, los umbrales y el registro por QR en Android, corregir los hallazgos heurísticos y realizar las entrevistas de validación.
-- **Sprints 3 y 4 (TB2):** construir la app en Flutter con paridad funcional para iOS, el modo sin conexión con Drift, el reporte de seguridad y la gestión de suscripciones; distribuir ambas apps con Firebase App Distribution.
+- **Sprint 2 (AV2), completado:** app Android conectada a los web services, CRUD de zonas y sensores, landing page actualizado y app Flutter al 30 %.
+- **Sprint 3 (TF), completado:** app Flutter para el segmento restaurante con registro, CRUD, cámara y datos sin conexión; términos y condiciones en ambas apps; datos reales y distribución con Firebase App Distribution.
+- **Siguientes pasos:** notificaciones push con Firebase Cloud Messaging en ambas apps, integración con sensores físicos y publicación en Google Play.
 - **Después del curso:** evaluar la integración con actuadores (válvulas y extractores), SMS como canal de respaldo para el plan Corporate, el panel multi-local para cadenas de restaurantes y la autenticación con JWT y doble factor.
 
 ## Video About-the-Team
@@ -713,7 +1055,7 @@ El video About-the-Product presenta el problema, la propuesta de valor de SmartG
 
 ## Video App Validation
 
-El video App Validation documentará las sesiones de prueba con usuarios de la versión distribuida mediante Firebase App Distribution y su evaluación según el formato de heurísticas del Anexo E. Se elaborará a partir del Sprint 2.
+El video App Validation presenta las sesiones de prueba con usuarios de ambos segmentos sobre la versión distribuida mediante Firebase App Distribution, a partir de las entrevistas de validación de la sección 4.3.
 
 # Glosario
 
