@@ -1168,15 +1168,13 @@ Las referencias se organizan según las categorías del Anexo G del enunciado. L
 
 ## Anexo C. Fuentes de los diagramas
 
-Los diagramas de arquitectura y de diseño táctico se mantienen como código en la carpeta `diagrams/` del repositorio del informe:
+Las fuentes de los diagramas y los archivos de diseño se entregan en el archivo *Final Project Artifacts* (`upc-pre-202620-1acc0238-4949-firesecure-artifacts-tb2.zip`):
 
-| Archivo | Contenido |
+| Carpeta | Contenido |
 |:--|:--|
-| `diagrams/workspace.dsl` | Modelo C4 completo en Structurizr DSL (contexto, contenedores, componentes y despliegue). |
-| `diagrams/c4-*.puml`, `diagrams/deployment.puml` | Diagramas C4 y de despliegue en C4-PlantUML. |
-| `diagrams/context-map.puml` | Context Map. |
-| `diagrams/tactical/class-*.puml` | Diagramas de clases del Domain Layer por bounded context. |
-| `diagrams/tactical/comp-*.puml` | Diagramas de componentes por bounded context. |
-| `diagrams/tactical/db-*.puml` | Diagramas de base de datos por bounded context y base de datos local Room. |
-
-
+| `01-ux-research/` | User Personas, User Journey Maps, Empathy Maps, Impact Maps y Lean UX Canvas. |
+| `02-strategic-ddd-architecture/` | Big Picture EventStorming, Candidate Context Discovery, Domain Message Flows, Bounded Context Canvases, Context Map y diagramas C4 de contexto, contenedores y despliegue. |
+| `03-tactical-ddd/` | Diagramas de componentes, de clases y de base de datos por bounded context, en Mermaid (`.mmd`) y en imagen (`.png`). |
+| `04-ux-ui-design/` | Guía de estilos, wireframes, wireflows, user flows, mock-ups del landing page y de la app, y prototipo en Figma. |
+| `05-project-management/` | Boards de Trello de los Sprints 1, 2 y 3. |
+| `06-implementation-evidence/` | Documentación de Swagger, despliegues, insights de colaboración, códigos QR de los sensores de demostración y script de datos reales. |
