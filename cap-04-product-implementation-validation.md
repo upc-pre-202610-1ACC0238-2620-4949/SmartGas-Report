@@ -1039,10 +1039,10 @@ El video About-the-Team presenta al equipo de FireSecure y el proceso de trabajo
 
 | Elemento | Detalle |
 |:--|:--|
-| Nomenclatura | `upc-pre-202620-1acc0238-4949-firesecure-about-the-team-av2.mp4` |
+| Nomenclatura | `upc-pre-202620-1acc0238-4949-firesecure-about-the-team-tb2.mp4` |
 | Duración | 5 minutos |
 | Entrega | AV2 (primera versión) y TB2 (versión final) |
-| URL | [About-the-Team](https://drive.google.com/drive/folders/1x8SksBAPJA5PsVpUFmCmuII6IFTFwRbO?hl=es) |
+| URL | [About-the-Team](https://drive.google.com/drive/folders/1x8SksBAPJA5PsVpUFmCmuII6IFTFwRbO) |
 
 ## Video About-the-Product
 
@@ -1050,8 +1050,7 @@ El video About-the-Product presenta el problema, la propuesta de valor de SmartG
 
 ![Video About-the-Product](./assets/video-about-the-product.jpeg)
 
-- **Duración:** 4:39
-- **URL YouTube:** [About-the-Product](https://www.youtube.com/watch?v=4hULzVNkIMQ)
+- **URL YouTube:** [About-the-Product](https://youtu.be/HNtpWftAqME)
 
 ## Video App Validation
 
@@ -1151,7 +1150,8 @@ Las referencias se organizan según las categorías del Anexo G del enunciado. L
 |:--|:--|:--|
 | Entrevistas de needfinding | AV1 | Enlaces individuales de OneDrive en la sección 2.2.2 |
 | Entrevistas de validación | AV2 | Enlaces individuales en la sección 4.3.2 |
-| About-the-Product | AV2 | [YouTube](https://www.youtube.com/watch?v=4hULzVNkIMQ) |
+| About-the-Product | TB2 | [YouTube](https://youtu.be/HNtpWftAqME) |
+| About-the-Team | TB2 | [Google Drive](https://drive.google.com/drive/folders/1x8SksBAPJA5PsVpUFmCmuII6IFTFwRbO) |
 
 ## Anexo B. Términos y condiciones de SmartGas
 
